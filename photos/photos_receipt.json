@@ -1,0 +1,47 @@
+{
+ "slug": "ikeys-deli-market",
+ "biz": "Ikey's Deli & Market",
+ "matched_name": "Ikey's Deli & Market",
+ "matched_addr": "603 Clayton Ave, Tupelo, MS 38804",
+ "fid": "facebook-page-61572042803294",
+ "count": 4,
+ "source": "facebook-page+press",
+ "photos": [
+  {
+   "file": "press_ikeys_1.jpg",
+   "url": "magnoliatribune.com-2026-11-19-photo-from-ikeys",
+   "bytes": 140893,
+   "w": 767,
+   "h": 501,
+   "sha256": "fcd3113fcef7e3fff790f99f3856d3e40f96dca7af6051006efcee5c0a96e98a",
+   "alt": "Ikey's Deli & Market storefront on Clayton Avenue in Tupelo"
+  },
+  {
+   "file": "page_08.jpg",
+   "url": "facebook-page+ikey-s-deli-market-61572042803294",
+   "bytes": 36964,
+   "w": 414,
+   "h": 414,
+   "sha256": "db244c768e4bc0f85c30598907c2d46ae4e11e2cc684b805ff8b695495d43d3c",
+   "alt": "Toasted sandwiches on checkered paper at Ikey's Deli & Market"
+  },
+  {
+   "file": "page_04.jpg",
+   "url": "facebook-page+ikey-s-deli-market-61572042803294",
+   "bytes": 35015,
+   "w": 414,
+   "h": 414,
+   "sha256": "d4d84855e2ac212406fb1056d56e5db82bc45b22cd6266901430b5473ee38a7f",
+   "alt": "Italian goods and gift basket in the Ikey's market"
+  },
+  {
+   "file": "page_09.jpg",
+   "url": "facebook-page+ikey-s-deli-market-61572042803294",
+   "bytes": 39413,
+   "w": 411,
+   "h": 414,
+   "sha256": "c617fc28253ba90003829b204c64ae74b9670d15b054209f03e9a0db0ca933d8",
+   "alt": "Baked dip with toasted bread at Ikey's Deli & Market"
+  }
+ ]
+}
