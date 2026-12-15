@@ -1,0 +1,9 @@
+{
+  "name": "ikeys-deli-market",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ikey's Deli & Market — deli & specialty market, 603 Clayton Avenue, Tupelo MS 38804 (websites lane)",
+  "main": "server.js",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node server.js" }
+}

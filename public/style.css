@@ -1,0 +1,114 @@
+/* Ikey's Deli & Market — Tupelo MS. Hand-rolled template v2, 2026-12-14.
+   Identity: the storefront sign — deep teal, warm orange, cream; checker-paper accents. */
+:root{
+  --ink:#132f31; --ink2:#0e2527; --ink3:#1b4144;
+  --cream:#f7f0e1; --sand:#e4d7bd; --teal:#123f42; --teal2:#0d3134;
+  --orange:#e0762f; --orangedark:#c25f1e; --paper:#fffdf6;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:#26302b;font:17px/1.6 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+img{max-width:100%;height:auto}
+a{color:var(--orangedark);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:0 18px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:var(--cream);padding:8px 14px;z-index:99}
+.skip:focus{left:8px}
+.serif{font-family:Georgia,"Times New Roman",serif}
+.cond{font-family:"Avenir Next Condensed","Arial Narrow",Impact,"Franklin Gothic Medium",sans-serif;text-transform:uppercase;letter-spacing:.06em}
+.checker{height:10px;background:repeating-conic-gradient(var(--ink) 0% 25%, var(--cream) 0% 50%) 0 0/20px 20px}
+
+/* header */
+.top{background:var(--teal);color:var(--cream);border-bottom:3px solid var(--orange)}
+.topwrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.brand{color:var(--cream);font-family:Georgia,serif;font-weight:700;font-size:1.6rem;line-height:1.05}
+.brand small{display:block;font-family:"Avenir Next Condensed","Arial Narrow",Impact,sans-serif;text-transform:uppercase;font-size:.62rem;font-weight:600;color:var(--orange);letter-spacing:.26em;margin-top:5px}
+.top nav{display:flex;gap:15px;align-items:center;flex-wrap:wrap}
+.top nav a{color:var(--cream);font-weight:600;font-size:.95rem}
+.top nav a:hover{color:var(--orange);text-decoration:none}
+.navcta{background:var(--orange);color:#fff !important;padding:8px 14px;border-radius:6px;font-variant-numeric:tabular-nums}
+.navcta:hover{background:var(--orangedark);color:#fff !important}
+
+/* hero */
+.hero{background:radial-gradient(120% 95% at 50% 0%,var(--ink3) 0%,var(--teal2) 58%,var(--ink2) 100%);color:var(--cream);padding:64px 0 56px;text-align:center}
+.eyebrow{color:var(--orange);font-family:"Avenir Next Condensed","Arial Narrow",Impact,sans-serif;text-transform:uppercase;font-weight:700;letter-spacing:.2em;font-size:.8rem;margin-bottom:16px}
+.hero h1{font-family:Georgia,serif;font-size:clamp(2.4rem,6vw,4rem);line-height:1.04;font-weight:700}
+.hero h1 .amp{color:var(--orange);font-style:italic}
+.hero .rule{width:120px;height:3px;background:var(--orange);margin:20px auto;border-radius:2px}
+.hero .sub{max-width:680px;margin:0 auto;color:var(--sand);font-size:1.08rem}
+.herocta{margin-top:28px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 20px;border:2px solid var(--sand);border-radius:8px;color:var(--cream);font-weight:700}
+.btn:hover{border-color:var(--orange);color:var(--orange);text-decoration:none}
+.btn.solid{background:var(--orange);border-color:var(--orange);color:#fff}
+.btn.solid:hover{background:var(--orangedark);border-color:var(--orangedark);color:#fff}
+.hourstrip{margin-top:30px;font-family:"Avenir Next Condensed","Arial Narrow",Impact,sans-serif;text-transform:uppercase;letter-spacing:.12em;font-size:.82rem;color:var(--sand)}
+.hourstrip b{color:var(--cream)}
+
+/* sections */
+section{padding:52px 0}
+.sec-dark{background:var(--teal2);color:var(--cream)}
+.sec-dark h2{color:var(--cream)}
+.sec-ink{background:var(--ink2);color:var(--cream)}
+.sec-ink h2{color:var(--cream)}
+h2{font-family:Georgia,serif;font-size:1.9rem;line-height:1.15;margin-bottom:10px;color:var(--ink)}
+.kicker{color:var(--orangedark);font-family:"Avenir Next Condensed","Arial Narrow",Impact,sans-serif;font-weight:800;letter-spacing:.18em;text-transform:uppercase;font-size:.75rem;margin-bottom:8px}
+.sec-dark .kicker,.sec-ink .kicker{color:var(--orange)}
+.lede{color:#4c564f;max-width:740px;margin-bottom:26px}
+.sec-dark .lede,.sec-ink .lede{color:var(--sand)}
+
+/* grids + cards */
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(max-width:760px){.grid3,.grid2{grid-template-columns:1fr}}
+.card{background:var(--paper);border:1px solid #ddd0b6;border-left:4px solid var(--orange);border-radius:8px;padding:20px}
+.sec-dark .card,.sec-ink .card{background:var(--ink3);border-color:#2c4a46;border-left-color:var(--orange)}
+.card h3{font-family:Georgia,serif;font-size:1.22rem;margin-bottom:6px}
+.card p{font-size:.98rem;color:#48524b}
+.sec-dark .card p,.sec-ink .card p{color:var(--sand)}
+.tag{display:inline-block;background:var(--orange);color:#fff;font-family:"Avenir Next Condensed","Arial Narrow",Impact,sans-serif;font-size:.7rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:3px 9px;border-radius:4px;margin-bottom:10px}
+
+/* menu list */
+.mlist{list-style:none;max-width:780px}
+.mlist li{padding:15px 0;border-bottom:1px solid #e0d4ba;display:flex;justify-content:space-between;gap:14px;align-items:baseline;flex-wrap:wrap}
+.mlist li:last-child{border-bottom:0}
+.mname{font-weight:800;font-size:1.1rem;font-family:Georgia,serif}
+.mname em{font-style:normal;color:var(--orangedark)}
+.mdesc{color:#5a6259;font-size:.95rem;max-width:520px}
+.sec-dark .mdesc,.sec-ink .mdesc{color:var(--sand)}
+.note{font-size:.9rem;color:#6b7268;margin-top:18px}
+.sec-dark .note,.sec-ink .note{color:#9fb3ab}
+
+/* story quote */
+.quote{border-left:4px solid var(--orange);padding:6px 0 6px 18px;margin:22px 0;font-family:Georgia,serif;font-style:italic;font-size:1.15rem;color:var(--ink)}
+.sec-dark .quote,.sec-ink .quote{color:var(--cream)}
+.quote small{display:block;font-family:"Avenir Next Condensed","Arial Narrow",Impact,sans-serif;font-style:normal;text-transform:uppercase;letter-spacing:.14em;font-size:.72rem;color:var(--orangedark);margin-top:8px}
+.sec-dark .quote small,.sec-ink .quote small{color:var(--orange)}
+
+/* hours table */
+.hours{max-width:520px}
+.hours table{width:100%;border-collapse:collapse}
+.hours td{padding:10px 4px;border-bottom:1px solid #e0d4ba;font-variant-numeric:tabular-nums}
+.hours td:last-child{text-align:right;font-weight:700}
+.hours tr.closed td{color:#8b9187}
+.sec-dark .hours td,.sec-ink .hours td{border-color:#2c4a46}
+.sec-dark .hours tr.closed td,.sec-ink .hours tr.closed td{color:#7e938c}
+
+/* map + contact */
+.mapbox{border-radius:10px;overflow:hidden;border:1px solid #ddd0b6;box-shadow:0 2px 10px rgba(19,47,49,.12)}
+.mapbox iframe{display:block;width:100%;height:340px;border:0}
+.cform{max-width:560px}
+.cform label{display:block;font-weight:700;font-size:.9rem;margin:14px 0 5px}
+.cform input,.cform textarea{width:100%;padding:11px 12px;border:1px solid #c9bc9f;border-radius:7px;background:var(--paper);font:inherit}
+.cform textarea{min-height:120px;resize:vertical}
+.cform button{margin-top:16px;background:var(--orange);color:#fff;border:0;border-radius:7px;padding:12px 22px;font-weight:800;font-size:1rem;cursor:pointer}
+.cform button:hover{background:var(--orangedark)}
+
+/* footer */
+.footline{background:var(--ink2);color:var(--sand);padding:40px 0 30px;border-top:3px solid var(--orange)}
+.footline .fbrand{font-family:Georgia,serif;font-weight:700;font-size:1.3rem;color:var(--cream)}
+.footline nav{display:flex;gap:14px;flex-wrap:wrap;margin:14px 0}
+.footline nav a{color:var(--sand);font-size:.92rem}
+.footline nav a:hover{color:var(--orange)}
+.footline .nap{font-size:.95rem;line-height:1.7}
+.footline .nap b{color:var(--cream)}
+.footline a{color:var(--sand)}

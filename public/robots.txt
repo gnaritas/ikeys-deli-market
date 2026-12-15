@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /
+
+Sitemap: https://ikeys-deli-market-demo.up.railway.app/sitemap.xml
